@@ -1,8 +1,4 @@
-.cmp-hello-world-sass {
-    &:before {
-        content: "\003e";
-
-        display: inline-block;
-        padding: 0 10px;
-    }
+.cmp-helloworld__title {
+    color: darkblue; // Esto pondrá tu texto en rojo
+    text-transform: uppercase; // Reforzamos tu lógica de negocio desde el CSS
 }
